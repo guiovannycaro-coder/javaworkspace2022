@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;SwaggerConfig.java&apos; to &apos;BackSpringBootPruebaMarkers/src/main/java/com.markers.infraestructure.config&apos;&#x0D;&#x0A;- Original project: &apos;GestionWSOlBack&apos;&#x0D;&#x0A;- Destination element: &apos;BackSpringBootPruebaMarkers/src/main/java/com.markers.infraestructure.config&apos;&#x0D;&#x0A;- Original element: &apos;com.gestion.infraestructure.config.SwaggerConfig.java&apos;" description="Copy compilation unit" destination="=BackSpringBootPruebaMarkers/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.markers.infraestructure.config" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.gestion.infraestructure.config{SwaggerConfig.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1746649901101" units="1" version="1.0"/>
+</session>

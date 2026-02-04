@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/jdk-17">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="lib" path="E:/Programacion/opt/WorkspaceEclipse2022/librerias/javax.jws-api_1.1.0.jar"/>
+	<classpathentry kind="lib" path="E:/Programacion/opt/WorkspaceEclipse2022/librerias/jaxws-api-2.3.1.jar"/>
+	<classpathentry kind="lib" path="C:/Users/USER/.m2/repository/jakarta/jws/jakarta.jws-api/2.1.0/jakarta.jws-api-2.1.0.jar" sourcepath="C:/Users/USER/.m2/repository/jakarta/jws/jakarta.jws-api/2.1.0/jakarta.jws-api-2.1.0-sources.jar">
+		<attributes>
+			<attribute name="maven.pomderived" value="true"/>
+			<attribute name="test" value="true"/>
+			<attribute name="maven.groupId" value="jakarta.jws"/>
+			<attribute name="maven.artifactId" value="jakarta.jws-api"/>
+			<attribute name="maven.version" value="2.1.0"/>
+			<attribute name="maven.scope" value="runtime"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="output" path="bin"/>
+</classpath>

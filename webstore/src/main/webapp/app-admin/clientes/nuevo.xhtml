@@ -1,0 +1,162 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<ui:composition xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:ui="http://java.sun.com/jsf/facelets"
+	xmlns:f="http://java.sun.com/jsf/core"
+	xmlns:h="http://java.sun.com/jsf/html"
+	xmlns:p="http://primefaces.org/ui" xmlns:jc="http://jc.faces/component"
+	template="../templates/templateC.xhtml">
+
+	<ui:define name="contenido1">
+		<li><a tabindex="0"
+			class="ui-menuitem-link ui-corner-all ui-breadcrumb-home-icon ui-icon ui-icon-home"
+			href="home.xhtml"><span
+				class="ui-menuitem-icon ui-icon pi pi-home ui-menuitem-icon-null"
+				aria-hidden="true"></span><span class="ui-menuitem-text"></span></a></li>
+		<li><a tabindex="0" aria-current="page"
+			class="ui-menuitem-link ui-corner-all" href="dashboard.html"><span
+				class="ui-menuitem-text">Clientes</span></a></li>
+	</ui:define>
+
+	<ui:define name="contenido2">
+
+		<div class="col-12 lg:col-6">
+			<div class="card height-100">
+				<div class="card-header">
+					<h5>Ingresar Nuevo Cliente</h5>
+					<div style=""></div>
+				</div>
+
+				<div class="pages-panel">
+				  <div class="card grid">
+					<h:form id="form1_">
+						<p:panelGrid columns="4" style="width: 100% !important;">
+							<h:panelGroup>
+								<h:outputText value="Nombre" styleClass="label" />
+								<h:outputText value="*" styleClass="oblig" />
+							</h:panelGroup>
+
+							<h:panelGroup>
+								<p:inputText value="#{clientesControl.obj.nombres}"
+									class="ui-inputfield ui-inputtext ui-widget ui-state-default ui-corner-all"
+									required="true" requiredMessage="Requerido!" id="attr_nombre" />
+								<p:message for="attr_nombre" />
+							</h:panelGroup>
+							
+							<h:panelGroup>
+								<h:outputText value="Tipo Documento" styleClass="label" />
+								<h:outputText value="*" styleClass="oblig" />
+							</h:panelGroup>
+
+							<h:panelGroup>
+								<p:inputText value="#{clientesControl.obj.tipoDocumento}"
+									class="ui-inputfield ui-inputtext ui-widget ui-state-default ui-corner-all"
+									required="true" requiredMessage="Requerido!" id="attr_tipoDocumento" />
+								<p:message for="attr_tipoDocumento" />
+							</h:panelGroup>
+							
+							
+							<h:panelGroup>
+								<h:outputText value="Numero Documento" styleClass="label" />
+								<h:outputText value="*" styleClass="oblig" />
+							</h:panelGroup>
+
+							<h:panelGroup>
+								<p:inputText value="#{clientesControl.obj.numDocumento}"
+									class="ui-inputfield ui-inputtext ui-widget ui-state-default ui-corner-all"
+									required="true" requiredMessage="Requerido!" id="attr_numDocumento" />
+								<p:message for="attr_numDocumento" />
+							</h:panelGroup>
+							
+							
+							<h:panelGroup>
+								<h:outputText value="Celular Uno" styleClass="label" />
+								<h:outputText value="*" styleClass="oblig" />
+							</h:panelGroup>
+
+							<h:panelGroup>
+								<p:inputText value="#{clientesControl.obj.numTelefono}"
+									class="ui-inputfield ui-inputtext ui-widget ui-state-default ui-corner-all"
+									required="true" requiredMessage="Requerido!" id="attr_numTelefono" />
+								<p:message for="attr_numTelefono" />
+							</h:panelGroup>
+							
+							<h:panelGroup>
+								<h:outputText value="direccion" styleClass="label" />
+								<h:outputText value="*" styleClass="oblig" />
+							</h:panelGroup>
+
+							<h:panelGroup>
+								<p:inputText value="#{clientesControl.obj.direccion}"
+									class="ui-inputfield ui-inputtext ui-widget ui-state-default ui-corner-all"
+									required="true" requiredMessage="Requerido!" id="attr_direccion" />
+								<p:message for="attr_direccion" />
+							</h:panelGroup>
+							
+								<h:panelGroup>
+								<h:outputText value="Telefono Dos" styleClass="label" />
+								<h:outputText value="*" styleClass="oblig" />
+							</h:panelGroup>
+
+							<h:panelGroup>
+								<p:inputText value="#{clientesControl.obj.numTelefono2}"
+									class="ui-inputfield ui-inputtext ui-widget ui-state-default ui-corner-all"
+									required="true" requiredMessage="Requerido!" id="attr_numTelefono2" />
+								<p:message for="attr_numTelefono2" />
+							</h:panelGroup>
+							
+								<h:panelGroup>
+								<h:outputText value="Ciudad" styleClass="label" />
+								<h:outputText value="*" styleClass="oblig" />
+							</h:panelGroup>
+
+							<h:panelGroup>
+								<p:inputText value="#{clientesControl.obj.idCiudad}"
+									class="ui-inputfield ui-inputtext ui-widget ui-state-default ui-corner-all"
+									required="true" requiredMessage="Requerido!" id="attr_idCiudad" />
+								<p:message for="attr_idCiudad" />
+							</h:panelGroup>
+							
+							
+									
+								<h:panelGroup>
+								<h:outputText value="Email" styleClass="label" />
+								<h:outputText value="*" styleClass="oblig" />
+							</h:panelGroup>
+
+							<h:panelGroup>
+								<p:inputText value="#{clientesControl.obj.email}"
+									class="ui-inputfield ui-inputtext ui-widget ui-state-default ui-corner-all"
+									required="true" requiredMessage="Requerido!" id="attr_email" />
+								<p:message for="attr_email" />
+							</h:panelGroup>
+
+						</p:panelGrid>
+						<br/>
+                            <p:commandButton style="width: 20% !important;height: 25px !important;margin:-3% 0% 0% 16% !important;  text-align: center !important;" value="Guardar" ajax="false" action="#{clientesControl.agregarClientes(clientesControl.obj)}" icon="fa fa-save" />
+					</h:form>
+					   <a	href="#{utilControl.getUrlWeb()}app-admin/clientes/clientes.xhtml" style="width: 20% !important;height: 25px !important;margin:-3% 0% 0% 39%; text-align: center;"
+                            class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only ui-button-info mr-2 mb-2 ui-ripple" >
+                           
+                            <span class="layout-menuitem-text">Regresar</span>
+                            <span class="ink animate"></span></a>
+					
+					 <h:panelGroup rendered="#{clientesControl.successful}">
+                            <script type="text/javascript">
+                                document.location.href = '#{utilControl.getUrlWeb()}app-admin/clientes/clientes.xhtml';
+                            </script>
+                        </h:panelGroup>
+                        
+                        
+                       
+                        	
+					</div>
+				</div>
+
+			</div>
+
+
+
+		</div>
+
+	</ui:define>
+</ui:composition>

@@ -1,0 +1,31 @@
+<!-- Use this file to deploy some handlers/chains and services      -->
+<!-- Two ways to do this:                                           -->
+<!--   java org.apache.axis.client.AdminClient deploy.wsdd          -->
+<!--      after the axis server is running                          -->
+<!-- or                                                             -->
+<!--   java org.apache.axis.utils.Admin client|server deploy.wsdd   -->
+<!--      from the same directory that the Axis engine runs         -->
+
+<deployment
+    xmlns="http://xml.apache.org/axis/wsdd/"
+    xmlns:java="http://xml.apache.org/axis/wsdd/providers/java">
+
+  <!-- Services from CalculadoraImplService WSDL service -->
+
+  <service name="CalculadoraImpl" provider="java:RPC" style="wrapped" use="literal">
+      <parameter name="wsdlTargetNamespace" value="http://implementacion.soa.com"/>
+      <parameter name="wsdlServiceElement" value="CalculadoraImplService"/>
+      <parameter name="schemaQualified" value="http://implementacion.soa.com"/>
+      <parameter name="wsdlServicePort" value="CalculadoraImpl"/>
+      <parameter name="className" value="com.soa.implementacion.CalculadoraImplSoapBindingImpl"/>
+      <parameter name="wsdlPortType" value="CalculadoraImpl"/>
+      <parameter name="typeMappingVersion" value="1.2"/>
+      <operation name="operacion" qname="operNS:operacion" xmlns:operNS="http://implementacion.soa.com" returnQName="retNS:operacionReturn" xmlns:retNS="http://implementacion.soa.com" returnType="rtns:double" xmlns:rtns="http://www.w3.org/2001/XMLSchema" soapAction="" >
+        <parameter qname="pns:opcion" xmlns:pns="http://implementacion.soa.com" type="tns:int" xmlns:tns="http://www.w3.org/2001/XMLSchema"/>
+        <parameter qname="pns:valor1" xmlns:pns="http://implementacion.soa.com" type="tns:int" xmlns:tns="http://www.w3.org/2001/XMLSchema"/>
+        <parameter qname="pns:valor2" xmlns:pns="http://implementacion.soa.com" type="tns:int" xmlns:tns="http://www.w3.org/2001/XMLSchema"/>
+      </operation>
+      <parameter name="allowedMethods" value="operacion"/>
+
+  </service>
+</deployment>

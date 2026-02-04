@@ -1,0 +1,5 @@
+INDEX VERSION 1.4+E:\Programacion\opt\java\WorkspaceEclipse2022\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+1807155889.index
+1833088105.index
+4252631660.index
+1394073978.index

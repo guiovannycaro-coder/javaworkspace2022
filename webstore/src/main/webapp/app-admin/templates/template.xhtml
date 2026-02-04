@@ -1,0 +1,489 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:ui="http://java.sun.com/jsf/facelets"
+	xmlns:f="http://java.sun.com/jsf/core"
+	xmlns:h="http://java.sun.com/jsf/html"
+	xmlns:p="http://primefaces.org/ui"
+	>
+
+
+<head id="j_idt5">
+           <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+           <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+           <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" />
+            <meta name="apple-mobile-web-app-capable" content="yes" />
+           <meta name="theme-color" content="blue" />
+
+         <link href="../resources/layout/images/favicon-32x32.png.png" rel="icon" type="image/png" sizes="32x32" />
+       <link href="../resources/layout/images/favicon-16x16.png.png" rel="icon"
+	type="image/png" sizes="16x16" />
+<link type="text/css" rel="stylesheet" href="../resources/theme.css" />
+<link type="text/css" rel="stylesheet"
+	href="../resources/primeicons/primeicons.css" />
+<link type="text/css" rel="stylesheet"
+	href="../resources/components.css" />
+<script type="text/javascript" src="../resources/jquery/jquery.js">
+		</script>
+<script type="text/javascript"
+	src="../resources/jquery/jquery-plugins.js">
+		</script>
+<script type="text/javascript" src="../resources/core.js">
+		</script>
+<script type="text/javascript" src="../resources/components.js"></script>
+<script type="text/javascript" src="../resources/moment/moment.js"></script>
+<script type="text/javascript" src="../resources/chartjs/chartjs.js"></script>
+<script type="text/javascript" src="../resources/touch/touchswipe.js"></script>
+<link type="text/css" rel="stylesheet"
+	href="../resources/toggleswitch/toggleswitch.css" />
+<script type="text/javascript"
+	src="../resources/toggleswitch/toggleswitch.js"></script>
+<link type="text/css" rel="stylesheet"
+	href="../resources/primeicons/primeicons.css" />
+<script type="text/javascript" src="../resources/js/layout.menu.js"></script>
+<link type="text/css" rel="stylesheet"
+	href="../resources/styles/layout-light.css" />
+<link type="text/css" rel="stylesheet"
+	href="../resources/primeflex/primeflex.css" />
+<link type="text/css" rel="stylesheet"
+	href="../resources/ripple/ripple.css" />
+<link type="text/css" rel="stylesheet"
+	href="../resources/styles/demo.css" />
+<script type="text/javascript"></script>
+
+      <link rel="stylesheet" href="../dataTable/css/style.css"/>
+      <!-- Demo CSS (No need to include it into your project) -->
+      <link rel="stylesheet" href="../dataTable/css/demo.css"/>
+      <!-- Bootstrap 5 CSS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.0/css/bootstrap.min.css"/>
+<!-- Data Table CSS -->
+<link rel='stylesheet' href='https://cdn.datatables.net/1.13.5/css/dataTables.bootstrap5.min.css'/>
+<!-- Font Awesome CSS -->
+<link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.6.3/css/font-awesome.min.css'/>
+
+<title>Bienvenidos - Administrador Contenidos</title>
+
+    <h:outputText value="#{usuarioControl.validarPrimerIngreso(loginAdminControl.usLog.idUsuario)}"/>
+                <h:panelGroup rendered="#{usuarioControl.redirigir == 'true' }">
+                    <script type="text/javascript">
+                        document.location.href = '#{utilControl.getUrlWeb()}app-admin/home_1.xhtml';
+                    </script>
+                </h:panelGroup>
+
+<!-- **JS** -->
+<!-- OPTIONAL DEPENDENCIES -->
+<!-- When enabled, ripple animation is activated. -->
+<script type="text/javascript" src="../resources/ripple/ripple.js"></script>
+
+<!-- LAYOUT DEPENDENCIES -->
+<!-- The menu widget dependencies are loaded by UltimaMenu. @see UltimaMenu.java -->
+<script type="text/javascript" src="../resources/js/layout.js"></script>
+
+<!-- APP DEPENDENCIES -->
+<script type="text/javascript">
+        //<![CDATA[
+            function ordersChartExtender() {
+                var textColor = getComputedStyle(document.body).getPropertyValue('--text-color') || 'rgba(0, 0, 0, 0.87)';
+                var gridLinesColor = getComputedStyle(document.body).getPropertyValue('--divider-color') || 'rgba(160, 167, 181, .3)';
+                var fontFamily = getComputedStyle(document.body).getPropertyValue('--font-family');
+                
+                this.cfg.config.options = {
+                    plugins: {
+                        legend: {
+                            display: true,
+                            labels: {
+                                fontFamily,
+                                color: textColor
+                            }
+                        }
+                    },
+                    responsive: true,
+                    scales: {
+                        y: {
+                            ticks: {
+                                fontFamily,
+                                color: textColor
+                            },
+                            grid: {
+                                color: gridLinesColor
+                            }
+                        },
+                        x: {
+                            ticks: {
+                                fontFamily,
+                                color: textColor
+                            },
+                            grid: {
+                                color: gridLinesColor
+                            }
+                        }
+                    }
+                };
+            }
+            
+            function overviewChartExtender(config) {
+                config.options.responsive = true;
+                config.options.scales = {
+                    y: {
+                        display: false
+                    },
+                    x: {
+                        display: false
+                    }
+                }
+            }
+            
+            function overviewChartExtender1() {
+                var config = this.cfg.config;
+                overviewChartExtender(config);
+                
+                var colors = getOverviewColors();
+                config.data.datasets[0].borderColor = colors.tealBorderColor;
+                config.data.datasets[0].backgroundColor = colors.tealBgColor;
+            }
+            
+            function overviewChartExtender2() {
+                var config = this.cfg.config;
+                overviewChartExtender(config);
+                
+                var colors = getOverviewColors();
+                config.data.datasets[0].borderColor = colors.tealBorderColor;
+                config.data.datasets[0].backgroundColor = colors.tealBgColor;
+            }
+            
+            function overviewChartExtender3() {
+                var config = this.cfg.config;
+                overviewChartExtender(config);
+                
+                var colors = getOverviewColors();
+                config.data.datasets[0].borderColor = colors.pinkBorderColor;
+                config.data.datasets[0].backgroundColor = colors.pinkBgColor;
+            }
+            
+            function overviewChartExtender4() {
+                var config = this.cfg.config;
+                overviewChartExtender(config);
+                
+                var colors = getOverviewColors();
+                config.data.datasets[0].borderColor = colors.tealBorderColor;
+                config.data.datasets[0].backgroundColor = colors.tealBgColor;
+            }
+
+            function getOverviewColors() {
+                var isLight = getComputedStyle(document.body).getPropertyValue('--layout-mode') !== 'dark';
+                return {
+                    pinkBorderColor: isLight ? '#E91E63' : '#EC407A',
+                    pinkBgColor: isLight ? '#F48FB1' : '#F8BBD0',
+                    tealBorderColor: isLight ? '#009688' : '#26A69A',
+                    tealBgColor: isLight ? '#80CBC4' : '#B2DFDB'
+                };
+            }
+
+            function chatContentScroll() {
+                var content = $('.chat-content')[0];
+
+                if (content) {
+                    content.scroll({
+                        top: content.scrollHeight
+                    });
+                }
+            }
+
+            function onChatInputKeyPress(event) {
+                if (event.keyCode == 13) {
+                    chatRC();
+                    
+                    return false; 
+                }
+            }
+
+            function onChatEmoji() {
+                PF('emojisOverlayPanelWidget').hide();
+
+                var input = $('.chat-input')[0];
+                input.focus();
+                input.setSelectionRange(input.value.length, input.value.length);
+            }
+        //]]>
+        </script>
+</head>
+
+
+
+<body class="ui-input-filled">
+
+	<div
+		class="layout-wrapper layout-menu-static layout-menu-light layout-topbar-blue">
+		<form id="layoutTopbarForm" name="layoutTopbarForm" method="post"
+			action="https://www.primefaces.org/ultima/favorites/dashboard.xhtml"
+			enctype="application/x-www-form-urlencoded">
+			<input type="hidden" name="layoutTopbarForm" value="layoutTopbarForm" />
+
+			<div class="layout-topbar shadow-4">
+				<div class="layout-topbar-left">
+					<a href="https://www.primefaces.org/ultima"
+						class="layout-topbar-logo"><img id="layoutTopbarForm:app-logo"
+						src="../imagenes/Fondo.jpg" alt=""
+						style="height: 2.25rem" /> </a> <a
+						class="layout-menu-button shadow-6" data-p-ripple="true"> <i
+						class="pi pi-chevron-right"></i>
+					</a> <a class="layout-topbar-mobile-button"
+						onclick="$('.layout-wrapper').toggleClass('layout-topbar-mobile-active')"
+						data-p-ripple="true"
+						data-p-styleclass="{ selector: '.layout-topbar-right', enterActiveClass: 'overlay-enter layout-topbar-mobile-active', enterToClass: 'layout-topbar-mobile-active', leaveActiveClass: 'overlay-leave layout-topbar-mobile-active' }">
+						<i class="pi pi-ellipsis-v fs-large"></i>
+					</a>
+				</div>
+
+				<div class="layout-topbar-right">
+					<div class="layout-topbar-actions-left">
+						
+						<script id="layoutTopbarForm:j_idt24_s" type="text/javascript">
+						$(function(){PrimeFaces.cw("MegaMenu","widget_layoutTopbarForm_j_idt24",{id:"layoutTopbarForm:j_idt24",autoDisplay:false,delay:0});});
+						</script>
+					</div>
+					<div class="layout-topbar-actions-right">
+						<ul class="layout-topbar-items">
+							<li class="layout-topbar-item layout-search-item"><a
+								class="layout-topbar-action rounded-circle" data-p-ripple="true"
+								data-p-styleclass="{ selector: '@next', enterClass: 'hidden', enterActiveClass: 'overlay-enter', leaveToClass: 'hidden', leaveActiveClass: 'overlay-leave', hideOnOutsideClick: true }">
+									<i class="pi pi-search fs-large"></i>
+							</a>
+
+								<div class="layout-search-panel ui-inputgroup ui-fluid hidden">
+									<span
+										class="ui-inputgroup-addon inline-flex align-items-center"><i
+										class="pi pi-search"></i></span><input id="layoutTopbarForm:j_idt53"
+										name="layoutTopbarForm:j_idt53" type="text"
+										class="ui-inputfield ui-inputtext ui-widget ui-state-default ui-corner-all "
+										placeholder="Search" />
+									<script id="layoutTopbarForm:j_idt53_s" type="text/javascript">
+									$(function(){PrimeFaces.cw("InputText","widget_layoutTopbarForm_j_idt53",{id:"layoutTopbarForm:j_idt53"});});
+									</script>
+									<span class="ui-inputgroup-addon"><button
+											id="layoutTopbarForm:j_idt55" name="layoutTopbarForm:j_idt55"
+											class="ui-button ui-widget ui-state-default ui-corner-all ui-button-icon-only rounded-button ui-button-flat ui-button-plain rounded-circle"
+											onclick="PrimeFaces.ab({s:&quot;layoutTopbarForm:j_idt55&quot;,f:&quot;layoutTopbarForm&quot;});return false;"
+											type="submit" data-p-styleclass-hide="true">
+											<span class="ui-button-icon-left ui-icon ui-c pi pi-times"></span><span
+												class="ui-button-text ui-c">ui-button</span>
+										</button>
+										<script id="layoutTopbarForm:j_idt55_s" type="text/javascript">$(function(){PrimeFaces.cw("CommandButton","widget_layoutTopbarForm_j_idt55",{id:"layoutTopbarForm:j_idt55"});});</script>
+									</span>
+								</div></li>
+							
+		
+							<li class="layout-topbar-item"><a
+								class="layout-topbar-action flex flex-row justify-content-center align-items-center px-2 rounded-circle"
+								data-p-ripple="true"
+								data-p-styleclass="{ selector: '@next', enterClass: 'hidden', enterActiveClass: 'overlay-enter', leaveToClass: 'hidden', leaveActiveClass: 'overlay-leave', hideOnOutsideClick: true }">
+									<img id="layoutTopbarForm:j_idt65"
+									src="../imagenes/usuario.png" alt=""
+									style="width: 32px; height: 32px;" />
+							</a>
+
+								<ul class="layout-topbar-action-panel shadow-6 hidden">
+									<li class="layout-topbar-action-item"><a
+										class="flex flex-row align-items-center gap-2"
+										data-p-ripple="true" data-p-styleclass-hide="true"> <i
+											class="pi pi-cog"></i> <span>Cambiar Contraseña</span>
+									</a></li>
+									<li class="layout-topbar-action-item">
+									
+									<a href="#{utilControl.getUrlWeb()}app-admin/logout.xhtml"
+										class="flex flex-row align-items-center gap-2"
+										data-p-ripple="true" data-p-styleclass-hide="true"> <i
+											class="pi pi-power-off"></i> <span>Logout</span>
+									</a>
+									</li>
+								</ul></li>
+						
+						</ul>
+					</div>
+				</div>
+			</div>
+			
+		</form>
+		
+		<form id="layoutMenuForm" name="layoutMenuForm" method="post"
+			action="https://www.primefaces.org/ultima/favorites/dashboard.xhtml"
+			enctype="application/x-www-form-urlencoded">
+			<input type="hidden" name="layoutMenuForm" value="layoutMenuForm" />
+			<script id="layoutMenuForm:j_idt94_s" type="text/javascript">$(function(){PrimeFaces.cw("Tooltip","widget_layoutMenuForm_j_idt94",{id:"layoutMenuForm:j_idt94",showEvent:"mouseenter",hideEvent:"mouseleave",showEffect:"fade",hideEffect:"fade",globalSelector:".layout\-menu\-slim .layout\-root\-menuitem > a, .layout\-menu\-slim .layout\-inline\-menu\-action\-item > a, .layout\-menu\-slim .layout\-inline\-menu\-action",styleClass:"layout\-menu\-tooltip"});});</script>
+
+			<div class="layout-menu-wrapper">
+				<div class="layout-menu-container">
+					<ul id="layoutMenuForm:j_idt100" role="menu" class="layout-menu">
+						<li id="layoutMenuForm:m_favorites" role="menuitem"
+							class="layout-root-menuitem">
+							<div>
+								<span class="layout-menuitem-text">Menu Administracion</span>
+							</div>
+							<a href="#" class="ui-ripple" tabindex="0"
+							data-tooltip="Favorites"><i
+								class="pi pi-fw pi-home layout-menuitem-icon"></i><span
+								class="layout-menuitem-text">Favorites</span><span
+								class="ink animate"></span><i
+								class="pi pi-fw pi-angle-down layout-submenu-toggler"></i></a>
+						</li>
+						
+						<li id="layoutMenuForm:m_hierarchy" role="menuitem"
+							class="layout-root-menuitem">
+						
+						<ul role="menu">
+								<li id="layoutMenuForm:m_sm1" role="menuitem"><a href="#"
+									class="ui-ripple" tabindex="0"><i
+										class="pi pi-fw pi-align-left layout-menuitem-icon"></i><span
+										class="layout-menuitem-text">Gestion</span><span
+										class="ink animate"></span><i
+										class="pi pi-fw pi-angle-down layout-submenu-toggler"></i></a>
+								<ul role="menu">
+										<li id="layoutMenuForm:m_sm11" role="menuitem"><a
+											href="#" class="ui-ripple" tabindex="0"><i
+												class="pi pi-fw pi-align-left layout-menuitem-icon"></i><span
+												class="layout-menuitem-text">Transacciones</span><span
+												class="ink animate"></span></a>
+										</li>
+										<li id="layoutMenuForm:m_sm12" role="menuitem"><a
+											href="#" class="ui-ripple" tabindex="0"><i
+												class="pi pi-fw pi-align-left layout-menuitem-icon"></i><span
+												class="layout-menuitem-text">Ventas</span><span
+												class="ink animate"></span></a>
+									</li>
+									</ul></li>
+								<li id="layoutMenuForm:m_sm2" role="menuitem"><a href="#"
+									class="ui-ripple" tabindex="0"><i
+										class="pi pi-fw pi-align-left layout-menuitem-icon"></i><span
+										class="layout-menuitem-text">Administracion</span><span
+										class="ink animate"></span><i
+										class="pi pi-fw pi-angle-down layout-submenu-toggler"></i></a>
+								<ul role="menu">
+										<li id="layoutMenuForm:m_sm21" role="menuitem"><a
+											href="#" class="ui-ripple" tabindex="0"><i
+												class="pi pi-fw pi-align-left layout-menuitem-icon"></i><span
+												class="layout-menuitem-text">Usuarios</span><span
+												class="ink animate"></span><i
+												class="pi pi-fw pi-angle-down layout-submenu-toggler"></i></a>
+										<ul role="menu">
+												<li id="layoutMenuForm:m_lnk211" role="menuitem"><a
+													class="ui-ripple" href="#" tabindex="0"><i
+														class="pi pi-fw pi-align-left layout-menuitem-icon"></i><span
+														class="layout-menuitem-text">Cambiar  Contraseñas</span></a></li>
+												<li id="layoutMenuForm:m_lnk212" role="menuitem"><a
+													class="ui-ripple" href="#" tabindex="0"><i
+														class="pi pi-fw pi-align-left layout-menuitem-icon"></i><span
+														class="layout-menuitem-text">Recordar</span></a></li>
+														<li id="layoutMenuForm:m_lnk212" role="menuitem"><a
+													class="ui-ripple" href="#" tabindex="0"><i
+														class="pi pi-fw pi-align-left layout-menuitem-icon"></i><span
+														class="layout-menuitem-text">Perfiles</span></a></li>
+											</ul></li>
+										<li id="layoutMenuForm:m_sm22" role="menuitem"><a
+											href="#{utilControl.getUrlWeb()}app-admin/clientes/clientes.xhtml" class="ui-ripple" tabindex="0"><i
+												class="pi pi-fw pi-align-left layout-menuitem-icon"></i><span
+												class="layout-menuitem-text">Clientes</span><span
+												class="ink animate"></span></a>
+										</li>
+											<li id="layoutMenuForm:m_sm22" role="menuitem"><a
+											href="#" class="ui-ripple" tabindex="0"><i
+												class="pi pi-fw pi-align-left layout-menuitem-icon"></i><span
+												class="layout-menuitem-text">Productos</span><span
+												class="ink animate"></span></a>
+										</li>
+									</ul></li>
+							</ul></li>
+						
+					</ul>
+					<script id="layoutMenuForm:j_idt100_s" type="text/javascript">$(function(){PrimeFaces.cw("Ultima","layoutMenuWidget",{id:"layoutMenuForm:j_idt100",pathname:"/ultima/favorites/dashboard.xhtml",stateKey:"pf\-ultima\-menu",stateStorage:"session"});});</script>
+
+					<div class="layout-inline-menu">
+						<a
+							class="layout-inline-menu-action flex flex-row align-items-center p-3"
+							style="min-width: 0" data-tooltip="Amy Elsner"
+							data-p-styleclass="{ selector: '@next', enterClass: 'hidden', enterActiveClass: 'slidedown', leaveToClass: 'hidden', leaveActiveClass: 'slideup', hideOnOutsideClick: false }">
+							<img id="layoutMenuForm:j_idt103"
+							src="../imagenes/usuario.png" alt=""
+							style="width: 32px; height: 32px;" /> <span
+							class="flex flex-column ml-2"> <span class="font-bold">#{personaControl.obtenerNombres(loginAdminControl.usLog.idPersona)}</span>
+						</span> <i class="layout-inline-menu-icon pi pi-angle-down ml-auto"></i>
+						</a>
+
+						<ul class="layout-inline-menu-action-panel hidden">
+							<li class="layout-inline-menu-action-item"><a
+								class="flex flex-row align-items-center" tabindex="0"
+								data-tooltip="Settings"> <i class="pi pi-cog pi-fw"></i> <span>Cambio Contraseña</span>
+							</a></li>
+							
+							<li class="layout-inline-menu-action-item"><a href="#{utilControl.getUrlWeb()}app-admin/logout.xhtml"
+								class="flex flex-row align-items-center" tabindex="0"
+								data-tooltip="Logout"> <i class="pi pi-power-off pi-fw"></i>
+									<span>Logout</span>
+							</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+			<input type="hidden" name="javax.faces.ViewState"
+				id="j_id1:javax.faces.ViewState:2"
+				value="-2051705286009691233:-3008446534826373419" autocomplete="off" />
+		</form>
+
+		<div class="layout-main">
+			<form id="layoutBreadCrumbForm" name="layoutBreadCrumbForm"
+				method="post"
+				action="https://www.primefaces.org/ultima/favorites/dashboard.xhtml"
+				enctype="application/x-www-form-urlencoded">
+				<input type="hidden" name="layoutBreadCrumbForm"
+					value="layoutBreadCrumbForm" />
+
+				<div
+					class="layout-breadcrumb-container flex justify-content-between align-items-center shadow-1">
+					<nav id="layoutBreadCrumbForm:j_idt108"
+						class="ui-breadcrumb ui-module ui-widget ui-widget-header ui-helper-clearfix ui-corner-all layout-breadcrumb pl-4 py-2"
+						aria-label="Breadcrumb">
+					<ol class="ui-breadcrumb-items">
+				<ui:insert name="contenido1"></ui:insert>
+					</ol>
+					</nav>
+					
+					
+				</div>
+				
+			</form>
+
+			<div class="layout-content">
+			<script id="dashboardForm:j_idt115" type="text/javascript">forceUpdate = function() {return PrimeFaces.ab({s:"dashboardForm:j_idt115",f:"dashboardForm",u:"dashboardForm",pa:arguments[0]});}</script>
+			   <div class="grid dashboard">
+				  <ui:insert name="contenido2">
+				  </ui:insert>
+				</div>
+			</div>
+			
+		</div>
+		<script type="text/javascript" src="../resources/js/layout.config.js"></script>
+	<script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
+		<script src='https://code.jquery.com/jquery-3.7.0.js'></script>
+<!-- Data Table JS -->
+<script src='https://cdn.datatables.net/1.13.5/js/jquery.dataTables.min.js'></script>
+<script src='https://cdn.datatables.net/responsive/2.1.0/js/dataTables.responsive.min.js'></script>
+<script src='https://cdn.datatables.net/1.13.5/js/dataTables.bootstrap5.min.js'></script>
+	  <script src="../dataTable/js/script.js"></script>	
+	
+		<script id="j_idt331_s" type="text/javascript">$(function(){PrimeFaces.cw("AjaxStatus","widget_j_idt331",{id:"j_idt331",delay:0});});</script>
+	</div>
+
+	<!-- **CSS** -->
+	<!-- LAYOUT DEPENDENCIES -->
+
+	<!-- OPTIONAL DEPENDENCIES -->
+	<!-- PrimeFlex is a lightweight responsive CSS utility library. This app contains two seperate packages; primeflex.min.css(v3.x) and primeflex-v2.min.css(v2.x) -->
+	<!-- When enabled, ripple animation is activated. -->
+
+	<!-- APP DEPENDENCIES -->
+
+</body>
+
+
+<!-- Mirrored from www.primefaces.org/ultima/favorites/dashboard.xhtml by HTTrack Website Copier/3.x [XR&CO'2014], Tue, 24 Sep 2024 00:02:45 GMT -->
+</html>
+
+		

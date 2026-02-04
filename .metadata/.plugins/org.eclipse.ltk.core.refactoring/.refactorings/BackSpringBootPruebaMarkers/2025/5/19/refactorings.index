@@ -1,0 +1,30 @@
+1746634291790	Rename type 'AuthenticationService'
+1746712497430	Copy compilation unit
+1746712557744	Copy compilation unit
+1746712637078	Copy compilation unit
+1746712745581	Copy compilation unit
+1746712796910	Copy compilation unit
+1746712887709	Copy compilation unit
+1746723801192	Delete element
+1746724522434	Rename package 'com.markers.domain.dao.dto'
+1746724578141	Copy package
+1746724594189	Rename type 'TipoDocumentoJpa'
+1746724607178	Rename type 'TipoDocumentoRecDtos'
+1746724618509	Rename type 'TipoDocumentoRecDtosImpl'
+1746724764508	Copy package
+1746724783393	Rename type 'RolesJpa'
+1746724795054	Rename type 'RolesRecDtos'
+1746724806674	Rename type 'RolesRecDtosImpl'
+1746724986543	Copy package
+1746725004631	Rename type 'TipoDocumentoJpa'
+1746725016890	Rename type 'TipoDocumentoRecDtos'
+1746725029283	Rename type 'TipoDocumentoRecDtosImpl'
+1746725146761	Copy package
+1746725162098	Rename type 'SolicitudesJpa'
+1746725169562	Rename type 'SolicitudesRecDtosImpl'
+1746725179532	Rename type 'SolicitudesRecDtos'
+1746740356716	Delete element
+1746744894563	Copy package
+1746744910688	Rename type 'TipoDocumentoJpa'
+1746744923778	Rename type 'TipoDocumentoRecDtos'
+1746744934807	Rename type 'TipoDocumentoRecDtosImpl'

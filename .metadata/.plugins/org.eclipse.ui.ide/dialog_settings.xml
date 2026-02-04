@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="SmartImportWizard">
+		<item key="SmartImportRootWizardPage.STORE_HIDE_ALREADY_OPEN" value="false"/>
+		<item key="SmartImportRootWizardPage.STORE_CLOSE_IMPORTED" value="false"/>
+		<item key="SmartImportRootWizardPage.STORE_NESTED_PROJECTS" value="true"/>
+		<item key="SmartImportRootWizardPage.STORE_CONFIGURE_NATURES" value="true"/>
+		<list key="org.eclipse.ui.internal.wizards.datatransfer.SmartImportRootWizardPage.knownSources">
+			<item value="E:\Programacion\opt\WorkspaceEclipse2022\PeopleManagementServiceSoa"/>
+			<item value="E:\Programacion\AplicacionesVarias\pruebaTecnica\Backend\GestionLogisticaWS"/>
+			<item value="E:\Programacion\opt\WorkspaceEclipse2022\pruebaTecnicaTccBak-master\pruebaTecnicaTccBak-master\GestionLogisticaWS"/>
+			<item value="E:\Programacion\opt\WorkspaceEclipse\GestionLogisticaWS"/>
+			<item value="E:\Programacion\opt\WorkspaceEclipse2022\pruebaTecnicaTccBak-master"/>
+			<item value="E:\Programacion\opt\WorkspaceEclipse\PROLINKTIC_MS_SGDEA"/>
+			<item value="E:\Programacion\opt\WorkspaceEclipse2022\pruebaTecnica"/>
+			<item value="E:\Programacion\opt\WorkspaceEclipse2022\GestionLogisticaBack"/>
+		</list>
+	</section>
+</section>

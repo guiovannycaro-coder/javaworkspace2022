@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kb-project>
+ <depends-on-projects/>
+ <used-by-projects/>
+ <paths>
+  <path value="E:/Programacion/software/apache-tomcat-9.0.65/lib/tomcat-jdbc.jar"/>
+  <path value="E:/Programacion/software/apache-tomcat-9.0.65/lib/catalina-ant.jar"/>
+  <path value="E:/Programacion/opt/WorkspaceEclipse2022/ServicioSoa/src/main/webapp/WEB-INF/lib/axis.jar"/>
+  <path value="E:/Programacion/software/apache-tomcat-9.0.65/lib/catalina-ssi.jar"/>
+  <path value="E:/Programacion/software/apache-tomcat-9.0.65/lib/tomcat-util-scan.jar"/>
+  <path value="E:/Programacion/software/apache-tomcat-9.0.65/lib/tomcat-i18n-cs.jar"/>
+  <path value="E:/Programacion/opt/WorkspaceEclipse2022/ServicioSoa/src/main/webapp/WEB-INF/lib/jaxrpc.jar"/>
+  <path value="E:/Programacion/software/apache-tomcat-9.0.65/lib/tomcat-jni.jar"/>
+  <path value="E:/Programacion/software/apache-tomcat-9.0.65/lib/tomcat-i18n-pt-BR.jar"/>
+  <path value="E:/Programacion/software/apache-tomcat-9.0.65/lib/tomcat-i18n-ko.jar"/>
+  <path value="E:/Programacion/software/apache-tomcat-9.0.65/lib/catalina.jar"/>
+  <path value="E:/Programacion/software/apache-tomcat-9.0.65/lib/tomcat-dbcp.jar"/>
+  <path value="E:/Programacion/opt/WorkspaceEclipse2022/ServicioSoa/src/main/webapp/WEB-INF/lib/saaj.jar"/>
+  <path value="E:/Programacion/software/apache-tomcat-9.0.65/lib/annotations-api.jar"/>
+  <path value="E:/Programacion/software/apache-tomcat-9.0.65/lib/servlet-api.jar"/>
+  <path value="E:/Programacion/software/apache-tomcat-9.0.65/lib/tomcat-util.jar"/>
+  <path value="E:/Programacion/software/apache-tomcat-9.0.65/lib/tomcat-i18n-fr.jar"/>
+  <path value="E:/Programacion/software/apache-tomcat-9.0.65/lib/tomcat-i18n-es.jar"/>
+  <path value="E:/Programacion/software/apache-tomcat-9.0.65/lib/tomcat-api.jar"/>
+  <path value="E:/Programacion/software/apache-tomcat-9.0.65/lib/el-api.jar"/>
+  <path value="E:/Programacion/software/apache-tomcat-9.0.65/lib/websocket-api.jar"/>
+  <path value="E:/Programacion/software/apache-tomcat-9.0.65/lib/catalina-ha.jar"/>
+  <path value="E:/Programacion/software/apache-tomcat-9.0.65/lib/catalina-tribes.jar"/>
+  <path value="E:/Programacion/software/apache-tomcat-9.0.65/lib/jasper.jar"/>
+  <path value="E:/Programacion/software/apache-tomcat-9.0.65/lib/tomcat-i18n-zh-CN.jar"/>
+  <path value="E:/Programacion/software/apache-tomcat-9.0.65/lib/catalina-storeconfig.jar"/>
+  <path value="E:/Programacion/software/apache-tomcat-9.0.65/lib/tomcat-i18n-de.jar"/>
+  <path value="E:/Programacion/software/apache-tomcat-9.0.65/lib/tomcat-i18n-ja.jar"/>
+  <path value="E:/Programacion/software/apache-tomcat-9.0.65/lib/jaspic-api.jar"/>
+  <path value="E:/Programacion/opt/WorkspaceEclipse2022/ServicioSoa/src/main/webapp/WEB-INF/lib/commons-discovery-0.2.jar"/>
+  <path value="E:/Programacion/opt/WorkspaceEclipse2022/ServicioSoa/src/main/webapp/WEB-INF/lib/wsdl4j.jar"/>
+  <path value="E:/Programacion/opt/WorkspaceEclipse2022/librerias/jaxws-api-2.3.1.jar"/>
+  <path value="E:/Programacion/software/apache-tomcat-9.0.65/lib/ecj-4.20.jar"/>
+  <path value="E:/Programacion/opt/WorkspaceEclipse2022/librerias/javax.jws-api_1.1.0.jar"/>
+  <path value="E:/Programacion/software/apache-tomcat-9.0.65/lib/tomcat-i18n-ru.jar"/>
+  <path value="E:/Programacion/software/apache-tomcat-9.0.65/lib/jasper-el.jar"/>
+  <path value="E:/Programacion/software/apache-tomcat-9.0.65/lib/tomcat-coyote.jar"/>
+  <path value="E:/Programacion/software/apache-tomcat-9.0.65/lib/jsp-api.jar"/>
+  <path value="E:/Programacion/opt/WorkspaceEclipse2022/ServicioSoa/src/main/webapp/WEB-INF/lib/commons-logging.jar"/>
+  <path value="E:/Programacion/software/apache-tomcat-9.0.65/lib/tomcat-websocket.jar"/>
+ </paths>
+ <validation>
+  <core validator-id="jsf-verification"/>
+  <core validator-id="jboss.cdi.core"/>
+  <el/>
+ </validation>
+ <aliases/>
+ <includes/>
+ <uris/>
+</kb-project>

@@ -1,0 +1,111 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<ui:composition xmlns="http://www.w3.org/1999/xhtml"
+	xmlns:ui="http://java.sun.com/jsf/facelets"
+	xmlns:f="http://java.sun.com/jsf/core"
+	xmlns:h="http://java.sun.com/jsf/html"
+	xmlns:p="http://primefaces.org/ui" xmlns:jc="http://jc.faces/component"
+	template="../templates/templateC.xhtml">
+
+	<ui:define name="contenido1">
+		<li><a tabindex="0"
+			class="ui-menuitem-link ui-corner-all ui-breadcrumb-home-icon ui-icon ui-icon-home"
+			href="home.xhtml"><span
+				class="ui-menuitem-icon ui-icon pi pi-home ui-menuitem-icon-null"
+				aria-hidden="true"></span><span class="ui-menuitem-text"></span></a></li>
+		<li><a tabindex="0" aria-current="page"
+			class="ui-menuitem-link ui-corner-all" href="dashboard.html"><span
+				class="ui-menuitem-text">Clientes</span></a></li>
+	</ui:define>
+
+	<ui:define name="contenido2">
+
+		<div class="col-12 lg:col-6">
+			<div class="card height-100">
+				<div class="card-header">
+					<h5>Listado de Clientes</h5>
+					
+
+					<a href="#{utilControl.getUrlWeb()}app-admin/clientes/nuevo.xhtml"
+					class="ui-button ui-widget ui-state-default ui-corner-all ui-button-text-only ui-button-success mr-2 mb-2"
+					 style="width: 30% !important;height: 25px !important"
+					 ><span class="ui-button-text ui-c">Nuevo</span></a>
+
+				
+				</div>
+
+
+
+<h:form id="formClientes">
+				<table id="example" class="table table-striped" style="width: 90%">
+					<thead>
+						<tr>
+							<th>id</th>
+							<th>nombres</th>
+							<th>tipodocumento</th>
+							<th>numdocumento</th>
+							<th>numtelefono</th>
+							<th>email</th>
+							<th>direccion</th>
+							<th>numtelefono2</th>
+							<th>ciudad</th>
+							<th>Accion</th>
+						</tr>
+					</thead>
+					<tbody>
+
+
+
+
+						<ui:repeat var="lst" value="#{clientesControl.listarClientes()}">
+							<tr>
+								<td>#{lst.idClientes}</td>
+								<td>#{lst.nombres}</td>
+								<td>#{lst.tipoDocumento}</td>
+								<td>#{lst.numDocumento}</td>
+								<td>#{lst.numTelefono}</td>
+								<td>#{lst.email}</td>
+								<td>#{lst.direccion}</td>
+								<td>#{lst.numTelefono2}</td>
+								<td>#{lst.idCiudad}</td>
+								<td>
+									
+					         
+										
+										<a href="#{clientesControl.editarClientes(lst.idClientes)}" >Editar</a>
+									
+										
+									 -
+									 
+									 
+									 	
+									
+											<a href="#{clientesControl.validarDato(lst.idClientes)}" >Eliminar</a>
+									
+								</td>
+							</tr>
+						</ui:repeat>
+					</tbody>
+					<tfoot>
+						<tr>
+							<th>id</th>
+							<th>nombres</th>
+							<th>tipodocumento</th>
+							<th>numdocumento</th>
+							<th>numtelefono</th>
+							<th>email</th>
+							<th>direccion</th>
+							<th>numtelefono2</th>
+							<th>ciudad</th>
+							<th>Accion</th>
+						</tr>
+					</tfoot>
+				</table>
+</h:form>
+			</div>
+
+
+
+		</div>
+
+	</ui:define>
+</ui:composition>

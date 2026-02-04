@@ -1,0 +1,11 @@
+127.0.0.1 - - [22/Jul/2025:09:00:16 -0500] "GET / HTTP/1.1" 404 687
+0:0:0:0:0:0:0:1 - - [22/Jul/2025:09:00:17 -0500] "GET /PeopleManagementServiceSoa/ HTTP/1.1" 404 718
+0:0:0:0:0:0:0:1 - - [22/Jul/2025:09:00:18 -0500] "GET /favicon.ico HTTP/1.1" 404 698
+127.0.0.1 - - [22/Jul/2025:09:06:52 -0500] "GET / HTTP/1.1" 404 687
+127.0.0.1 - - [22/Jul/2025:09:07:40 -0500] "POST /ServicioSoa/services/AdminService HTTP/1.0" 200 291
+127.0.0.1 - - [22/Jul/2025:09:07:40 -0500] "POST /ServicioSoa/services/AdminService HTTP/1.0" 200 4715
+0:0:0:0:0:0:0:1 - - [22/Jul/2025:09:07:57 -0500] "GET / HTTP/1.1" 404 687
+0:0:0:0:0:0:0:1 - - [22/Jul/2025:09:08:20 -0500] "GET /ServicioSoa HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [22/Jul/2025:09:08:20 -0500] "GET /ServicioSoa/ HTTP/1.1" 404 703
+0:0:0:0:0:0:0:1 - - [22/Jul/2025:09:09:58 -0500] "GET /ServicioSoa/servlet/AxisServlet HTTP/1.1" 200 493
+0:0:0:0:0:0:0:1 - - [22/Jul/2025:09:10:30 -0500] "GET /ServicioSoa/services/PeopleImpl?wsdl HTTP/1.1" 200 5740
